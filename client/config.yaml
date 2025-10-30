@@ -1,0 +1,18 @@
+# Client Configuration
+server:
+  host: "127.0.0.1"
+  control_port: 6000
+  file_port: 6001
+  screen_port: 6002
+  video_udp_port: 7000
+  audio_udp_port: 7001
+
+# Media Configuration
+media:
+  video_width: 1280
+  video_height: 720
+  video_fps: 24
+  video_bitrate: 1500000
+  audio_sample_rate: 48000
+  audio_bitrate: 32000
+

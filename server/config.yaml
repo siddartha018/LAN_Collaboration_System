@@ -1,0 +1,33 @@
+# Server Configuration
+server:
+  host: "0.0.0.0"
+  control_port: 6000
+  file_port: 6001
+  screen_port: 6002
+  video_udp_port: 7000
+  audio_udp_port: 7001
+
+# Session Configuration
+session:
+  room_id: "default"
+  max_users: 50
+  heartbeat_interval: 5.0
+  connection_timeout: 30.0
+
+# Media Configuration
+media:
+  video_bitrate: 1500000  # 1.5 Mbps
+  audio_bitrate: 32000    # 32 kbps
+  audio_sample_rate: 48000
+
+# File Storage
+files:
+  storage_path: "./files"
+  max_file_size: 104857600  # 100MB
+  cleanup_interval: 3600  # 1 hour
+
+# Logging
+logging:
+  level: "INFO"
+  file: "server.log"
+

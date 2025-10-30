@@ -1,0 +1,22 @@
+# Core dependencies
+PySide6>=6.6.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+sounddevice>=0.4.6
+pyav>=12.0.0
+pyogg>=0.6.14a1
+opuslib>=3.0.1
+structlog>=23.2.0
+mss>=9.0.1
+
+# Networking
+asyncio-compat>=0.1.2
+
+# Packaging
+pyinstaller>=6.0.0
+
+# Development
+pytest>=7.4.0
+black>=23.9.0
+
